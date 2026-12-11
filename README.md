@@ -171,6 +171,7 @@ Potential areas for further development include:
 
 Contributions, suggestions and improvements are welcome as the project evolves.
 
-14. License
-
-License details will be added when the project licensing decision has been finalised.
+14. External Service 
+I will be using Resend as my external service, to send automated emails when a lead is 
+registered, updated or followed up. I will create an account, install the official Resend Node.js 
+package.
